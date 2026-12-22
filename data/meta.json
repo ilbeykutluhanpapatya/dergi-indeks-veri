@@ -67,7 +67,8 @@
   "econlit": 1404,
   "compendex": 5764,
   "openalex_eslesen": 68065,
-  "geri_cekilen_toplam": 52867
+  "geri_cekilen_toplam": 52867,
+  "sjr_zirve": 481
  },
  "shard": 512,
  "bit": {
@@ -88,6 +89,12 @@
   "utd24": 16384,
   "oa": 32768,
   "abdc": 65536,
-  "ccf": 131072
+  "ccf": 131072,
+  "zirve": 262144
+ },
+ "zirve_kurali": {
+  "ilk": 3,
+  "en_az_dergi": 50,
+  "wos_cekirdek": true
  }
 }
