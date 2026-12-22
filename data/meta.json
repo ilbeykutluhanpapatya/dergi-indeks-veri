@@ -92,6 +92,7 @@
   "ccf": 131072,
   "zirve": 262144
  },
+ "slug_shard": 64,
  "zirve_kurali": {
   "ilk": 3,
   "en_az_dergi": 50,
