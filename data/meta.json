@@ -68,7 +68,7 @@
   "compendex": 5764,
   "openalex_eslesen": 68065,
   "geri_cekilen_toplam": 52867,
-  "sjr_zirve": 481
+  "sjr_zirve": 393
  },
  "shard": 512,
  "bit": {
@@ -95,7 +95,7 @@
  "slug_shard": 64,
  "zirve_kurali": {
   "ilk": 3,
-  "en_az_dergi": 50,
+  "en_az_dergi": 100,
   "wos_cekirdek": true
  }
 }
