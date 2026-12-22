@@ -1,0 +1,93 @@
+{
+ "olusturma": "2026-12-22",
+ "dergi_sayisi": 78823,
+ "kaynaklar": {
+  "scopus": {
+   "dosya": "scopus_ext_list_Nov_2026.xlsx",
+   "kayit": 49442
+  },
+  "sjr": {
+   "dosya": "sjr_2025.csv",
+   "kayit": 32193
+  },
+  "abdc": {
+   "dosya": "abdc_jql_2025_v4.xlsx",
+   "kayit": 16210
+  },
+  "doaj": {
+   "dosya": "doaj.csv",
+   "kayit": 23767
+  },
+  "pubmed": {
+   "dosya": "nlm_J_Medline.txt",
+   "kayit": 38151
+  },
+  "erih": {
+   "dosya": "erih/p*.json",
+   "kayit": 13127
+  },
+  "econlit": {
+   "dosya": "econlit.csv",
+   "kayit": 2042
+  },
+  "compendex": {
+   "dosya": "compendex_source_list_082026.xlsx",
+   "kayit": 5770
+  },
+  "openalex": {
+   "dosya": "openalex_sources (2026-10-14)",
+   "kayit": 217114
+  },
+  "wos": {
+   "dosya": "Clarivate MJL koleksiyon listeleri (2026-12-22)",
+   "kayit": 24257
+  },
+  "retractionwatch": {
+   "dosya": "retractionwatch.csv",
+   "kayit": 52869
+  }
+ },
+ "kapsama": {
+  "scopus": 48478,
+  "scopus_aktif": 32580,
+  "sjr": 31738,
+  "wos_herhangi": 23093,
+  "wos_SCIE": 9464,
+  "wos_SSCI": 3548,
+  "wos_AHCI": 1799,
+  "wos_ESCI": 9442,
+  "abdc_2025": 2644,
+  "ft50": 50,
+  "utd24": 24,
+  "ccf": 290,
+  "doaj": 23671,
+  "pubmed": 33092,
+  "medline": 5150,
+  "erih": 13104,
+  "econlit": 1404,
+  "compendex": 5764,
+  "openalex_eslesen": 68065,
+  "geri_cekilen_toplam": 52867
+ },
+ "shard": 512,
+ "bit": {
+  "scopus_aktif": 1,
+  "scopus_pasif": 2,
+  "sjr": 4,
+  "SCIE": 8,
+  "SSCI": 16,
+  "AHCI": 32,
+  "ESCI": 64,
+  "doaj": 128,
+  "pubmed": 256,
+  "medline": 512,
+  "erih": 1024,
+  "econlit": 2048,
+  "compendex": 4096,
+  "ft50": 8192,
+  "utd24": 16384,
+  "oa": 32768,
+  "abdc": 65536,
+  "ccf": 131072
+ }
+}
